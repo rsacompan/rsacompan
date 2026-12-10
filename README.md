@@ -1,5 +1,7 @@
-👋 Hey There! Innovating Non Stop For A Better Tech Industry!
-he/him
-Using Our Resources to create increadible things!
-HTML,CSS 
+👋 Hey There! Innovating non stop for a more ethical tech industry!
+
+Creating software not for the profit but for the fun of it!
+
+
+
 Software For Everyone No Matter What
