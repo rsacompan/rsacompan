@@ -2,6 +2,8 @@
 
 Creating software not for the profit but for the fun of it!
 
-
+Specialzing in HTML & CSS. And occasionally in Javascript, PHP & Electron!
 
 Software For Everyone No Matter What
+
+INNOVATION!!!!!
